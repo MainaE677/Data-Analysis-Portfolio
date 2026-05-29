@@ -44,10 +44,6 @@ In this section I will list data analytics projects briefly describing the techn
 
 **Results:** Using Python functions the analysis revealed that votes and budget have the highest correlation with gross earnings, while the company has no significant correlation.
 
-### Tech Store Sales Analysis
-
-**Goal:** To examine the sales history of the store and extract insights on its performance, as well as to identify potential improvements that can be implemented.
-
 ### Covid 19 Data Exploration
 
 **Code:** [`COVID Portfolio Project.sql`](https://github.com/MainaE677/COVID-portfolio-project/blob/main/COVID%20Portfolio%20Project.sql)
